@@ -10,7 +10,7 @@ st.set_page_config(
 
 @st.cache_resource
 def load_model():
-    return joblib.load("/content/model.pkl")
+    return joblib.load("model.pkl")
 
 model = load_model()
 
